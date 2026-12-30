@@ -6,9 +6,16 @@ export type Allowance = "ok" | "visitor_limit" | "total_limit";
 
 const UNKNOWN_ADDRESS = "unknown";
 
-/** The last address is the one our own proxy added. Visitors can invent the ones before it. */
+/**
+ * CloudFront sets this header itself, as "address:port". Visitors can put invented addresses
+ * into x-forwarded-for, and its last entry is a server of AWS.
+ */
+const ADDRESS_HEADER = "cloudfront-viewer-address";
+const PORT = /:\d+$/;
+
+/** The port changes with each connection, so it doesn't belong to the visitor's identity. */
 export function visitorAddress(headers: Headers): string {
-  return headers.get("x-forwarded-for")?.split(",").at(-1)?.trim() || UNKNOWN_ADDRESS;
+  return headers.get(ADDRESS_HEADER)?.replace(PORT, "") || UNKNOWN_ADDRESS;
 }
 
 export async function takeReading(address: string): Promise<Allowance> {
