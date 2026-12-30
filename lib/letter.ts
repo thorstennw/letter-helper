@@ -11,7 +11,7 @@ const answer = z.object({ text: z.string(), sentences });
 
 export const explanationSchema = z.object({
   isLetter: z.boolean().describe("False when the text isn't a letter or can't be understood"),
-  sender: z.string().describe("Who sent the letter"),
+  sender: z.string().describe("The organisation that sent the letter, or the person if there is none, as printed and not translated"),
   request: answer.describe("What the sender wants from the reader or has decided, with any amount of money"),
   dates: z.array(
     z.object({
