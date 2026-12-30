@@ -1,0 +1,375 @@
+:root {
+  --desk: #d3dde6;
+  --paper: #ffffff;
+  --ink: #16202e;
+  --pen: #1c3f94;
+  --warning: #9c1c2e;
+  --request: #ffe666;
+  --date: #ffb8d2;
+  --step: #b4ec9c;
+  --gutter: clamp(1.25rem, 5vw, 4rem);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--desk);
+  color: var(--ink);
+  font: 1.1875rem/1.5 var(--font-main), system-ui, sans-serif;
+}
+
+main:focus {
+  outline: none;
+}
+
+p,
+ul,
+ol {
+  margin: 0;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 1rem var(--gutter);
+}
+
+.site-name {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-weight: 700;
+}
+
+.language-switch {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.language-switch button {
+  min-height: 2.75rem;
+  padding: 0 0.875rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: none;
+}
+
+.language-switch [aria-pressed="true"] {
+  background: var(--paper);
+  font-weight: 700;
+}
+
+.alert {
+  color: var(--warning);
+  font-weight: 700;
+}
+
+.primary,
+.photo-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3.5rem;
+  padding: 0.5rem 1.5rem;
+  border: 0;
+  border-radius: 0.25rem;
+  background: var(--pen);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.text-button {
+  min-height: 2.75rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--pen);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* Start */
+
+.start {
+  display: grid;
+  gap: 3rem;
+  max-width: 68rem;
+  padding: clamp(1rem, 6vh, 4rem) var(--gutter) 3rem;
+}
+
+.start h1 {
+  max-width: 14ch;
+  text-wrap: balance;
+  margin: 0 0 1.25rem;
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+}
+
+.intro {
+  max-width: 34rem;
+  margin-bottom: 1.75rem;
+  font-size: 1.3125rem;
+}
+
+.start .alert {
+  max-width: 34rem;
+  margin-bottom: 1.25rem;
+}
+
+/* The input fills the button invisibly, so it keeps its keyboard and screen reader support. */
+.photo-button {
+  position: relative;
+}
+
+.photo-button input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.photo-button:has(:focus-visible) {
+  outline: 3px solid var(--pen);
+  outline-offset: 3px;
+}
+
+.privacy {
+  max-width: 34rem;
+  margin-top: 1.25rem;
+  font-size: 1rem;
+}
+
+.samples h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.1875rem;
+}
+
+.samples ul {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 26rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* Small envelopes: a sheet with a window for the address. */
+.samples button {
+  position: relative;
+  width: 100%;
+  min-height: 4.5rem;
+  padding: 0.75rem 1.25rem 0.75rem 6.5rem;
+  border: 0;
+  background: var(--paper);
+  text-align: left;
+}
+
+.samples button::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 1.25rem;
+  width: 4rem;
+  height: 1.75rem;
+  border-radius: 0.25rem;
+  background: var(--desk);
+  transform: translateY(-50%);
+}
+
+.samples button:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (min-width: 60rem) {
+  .start {
+    grid-template-columns: 3fr 2fr;
+    align-items: end;
+  }
+}
+
+/* Reading */
+
+.reading {
+  padding: 1rem var(--gutter) 3rem;
+}
+
+.reading p {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.reading img {
+  display: block;
+  width: min(100%, 24rem);
+}
+
+/* Result */
+
+.result {
+  display: grid;
+  gap: 2rem;
+  padding: 0.5rem var(--gutter) 3rem;
+}
+
+.answers h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.15;
+}
+
+.answers section {
+  max-width: 38rem;
+  margin: 1.75rem 0;
+}
+
+.answers h2 {
+  margin: 0 0 0.625rem;
+  font-size: clamp(1.625rem, 4vw, 2.125rem);
+  line-height: 1.25;
+}
+
+.answers ul {
+  padding: 0;
+  list-style: none;
+}
+
+.answers ol {
+  padding-left: 1.5rem;
+}
+
+.answers li {
+  margin-bottom: 0.875rem;
+}
+
+.marker {
+  padding: 0 0.25em;
+  margin-left: -0.25em;
+}
+
+.marker-request,
+.mark-request {
+  background: var(--request);
+}
+
+.marker-date,
+.mark-date {
+  background: var(--date);
+}
+
+.marker-step,
+.mark-step {
+  background: var(--step);
+}
+
+/* A sentence that backs up several answers carries each of their colors. */
+.mark-request.mark-date {
+  background: linear-gradient(var(--request) 50%, var(--date) 50%);
+}
+.mark-request.mark-step {
+  background: linear-gradient(var(--request) 50%, var(--step) 50%);
+}
+.mark-date.mark-step {
+  background: linear-gradient(var(--date) 50%, var(--step) 50%);
+}
+.mark-request.mark-date.mark-step {
+  background: linear-gradient(var(--request) 33%, var(--date) 33% 67%, var(--step) 67%);
+}
+
+mark {
+  color: inherit;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+mark:focus {
+  outline: 3px solid var(--pen);
+  outline-offset: 2px;
+}
+
+.date {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+}
+
+.disclaimer {
+  max-width: 38rem;
+  margin-bottom: 1.5rem;
+}
+
+.letter {
+  min-width: 0;
+  align-self: start;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+  background: var(--paper);
+}
+
+.letter h2 {
+  margin: 0 0 1rem;
+  font-size: 1.1875rem;
+}
+
+.letter-text {
+  white-space: pre-wrap;
+  overflow-wrap: break-word;
+  font-size: 1.0625rem;
+}
+
+.letter details {
+  margin-top: 1.5rem;
+}
+
+.letter summary {
+  min-height: 2.75rem;
+  color: var(--pen);
+  cursor: pointer;
+}
+
+.letter img {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--desk);
+}
+
+@media (min-width: 60rem) {
+  .result {
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+  }
+
+  .letter {
+    position: sticky;
+    top: 1rem;
+    max-height: calc(100dvh - 2rem);
+    overflow-y: auto;
+  }
+}
