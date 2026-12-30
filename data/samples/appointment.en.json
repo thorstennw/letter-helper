@@ -1,0 +1,108 @@
+{
+  "transcript": "Stadt Musterstadt\nAmt für Migration\n\nAktenzeichen: MU-4711-26\nZimmer 214\nMusterstadt, 4. Januar 2027\n\nFrau\nAmira Beispiel\nMusterweg 12\n00000 Musterstadt\n\nVerlängerung Ihrer Aufenthaltserlaubnis – Vorsprache\n\nSehr geehrte Frau Beispiel,\n\nzur Bearbeitung Ihres Antrags auf Verlängerung der Aufenthaltserlaubnis ist Ihre persönliche Vorsprache erforderlich. Hierzu bitten wir Sie, am Dienstag, den 26. Januar 2027, um 10:30 Uhr in Zimmer 214 zu erscheinen.\n\nFolgende Unterlagen sind im Original vorzulegen:\n\n•\tgültiger Reisepass\n•\tein aktuelles biometrisches Lichtbild\n•\tGehaltsabrechnungen der letzten drei Monate\n•\tNachweis über die Krankenversicherung\n\nFür die Verlängerung wird eine Gebühr in Höhe von 93,00 Euro erhoben, die am Tag der Vorsprache zu entrichten ist.\n\nSollten Sie den Termin nicht wahrnehmen können, teilen Sie uns dies bitte bis spätestens 19. Januar 2027 schriftlich mit. Bei unentschuldigtem Fernbleiben kann über Ihren Antrag nach Aktenlage entschieden werden.\n\nMit freundlichen Grüßen\nIm Auftrag\n\nK. Muster\n\nMusterbrief: Absender, Personen und Aktenzeichen sind frei erfunden.",
+  "sender": "Stadt Musterstadt, Amt für Migration (Office of Migration)",
+  "request": {
+    "text": "You need to attend a personal interview to extend your residence permit (Aufenthaltserlaubnis). You must bring originals of your valid passport, a recent biometric photo, your salary slips from the last three months, and proof of health insurance. You must pay a fee of €93.00 on the day of your appointment.",
+    "evidence": [
+      {
+        "start": 237,
+        "end": 354
+      },
+      {
+        "start": 455,
+        "end": 503
+      },
+      {
+        "start": 505,
+        "end": 525
+      },
+      {
+        "start": 526,
+        "end": 565
+      },
+      {
+        "start": 566,
+        "end": 611
+      },
+      {
+        "start": 612,
+        "end": 651
+      },
+      {
+        "start": 653,
+        "end": 767
+      }
+    ]
+  },
+  "steps": [
+    {
+      "text": "Bring the original documents: your valid passport, a recent biometric photo, your salary slips from the last three months, and proof of health insurance.",
+      "evidence": [
+        {
+          "start": 455,
+          "end": 503
+        },
+        {
+          "start": 505,
+          "end": 525
+        },
+        {
+          "start": 526,
+          "end": 565
+        },
+        {
+          "start": 566,
+          "end": 611
+        },
+        {
+          "start": 612,
+          "end": 651
+        }
+      ]
+    },
+    {
+      "text": "Attend your interview in room 214 on 26 January 2027 at 10:30.",
+      "evidence": [
+        {
+          "start": 355,
+          "end": 453
+        }
+      ]
+    },
+    {
+      "text": "Pay the fee of €93.00 on the day of your appointment.",
+      "evidence": [
+        {
+          "start": 653,
+          "end": 767
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "label": "Appear for your residence permit extension interview",
+      "date": "2027-01-26",
+      "time": "10:30",
+      "note": null,
+      "evidence": [
+        {
+          "start": 355,
+          "end": 453
+        }
+      ]
+    },
+    {
+      "label": "Tell the office if you cannot come",
+      "date": "2027-01-19",
+      "time": null,
+      "note": null,
+      "evidence": [
+        {
+          "start": 769,
+          "end": 890
+        }
+      ]
+    }
+  ]
+}
