@@ -1,0 +1,46 @@
+{
+  "transcript": "Familienkasse Musterland\nGeschäftszeichen: FK-000-815\nMusterstadt, 5. Januar 2027\n\nFrau\nAmira Beispiel\nMusterweg 12\n00000 Musterstadt\n\nAblehnung Ihres Antrags auf Kindergeld\n\nSehr geehrte Frau Beispiel,\n\nIhren Antrag auf Kindergeld vom 12. November 2026 lehne ich ab.\n\nBegründung: Die mit Schreiben vom 25. November 2026 angeforderte Geburtsurkunde Ihres Kindes haben Sie bis heute nicht vorgelegt. Die Anspruchsvoraussetzungen konnten daher nicht festgestellt werden.\n\nRechtsbehelfsbelehrung: Gegen diesen Bescheid ist der Einspruch statthaft. Der Einspruch ist innerhalb eines Monats nach Bekanntgabe dieses Bescheides bei der oben bezeichneten Familienkasse schriftlich einzulegen. Bei Zusendung durch einfachen Brief gilt die Bekanntgabe mit dem vierten Tag nach Aufgabe zur Post als bewirkt.\n\nReichen Sie die fehlende Urkunde zusammen mit dem Einspruch ein, wird Ihr Antrag erneut geprüft.\n\nMit freundlichen Grüßen\nIm Auftrag\n\nT. Muster\n\nMusterbrief: Absender, Personen und Aktenzeichen sind frei erfunden.",
+  "sender": "Familienkasse Musterland",
+  "request": {
+    "text": "Your application for child benefit (Kindergeld) from 12 November 2026 is rejected.",
+    "evidence": [
+      {
+        "start": 204,
+        "end": 267
+      }
+    ]
+  },
+  "steps": [
+    {
+      "text": "Send the child's birth certificate (Geburtsurkunde) together with your written objection (Einspruch) to Familienkasse Musterland. This is so they can check your application again.",
+      "evidence": [
+        {
+          "start": 798,
+          "end": 894
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "label": "Deadline to lodge an objection (Einspruch)",
+      "date": null,
+      "time": null,
+      "note": "One month from the date the letter reaches you. If this letter is sent by ordinary post, it is considered delivered on the fourth day after it is put in the post.",
+      "evidence": [
+        {
+          "start": 470,
+          "end": 544
+        },
+        {
+          "start": 545,
+          "end": 684
+        },
+        {
+          "start": 685,
+          "end": 796
+        }
+      ]
+    }
+  ]
+}

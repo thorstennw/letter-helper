@@ -1,0 +1,62 @@
+{
+  "transcript": "Familienkasse Musterland\nGeschäftszeichen: FK-000-815\nMusterstadt, 5. Januar 2027\n\nFrau\nAmira Beispiel\nMusterweg 12\n00000 Musterstadt\n\nAblehnung Ihres Antrags auf Kindergeld\n\nSehr geehrte Frau Beispiel,\n\nIhren Antrag auf Kindergeld vom 12. November 2026 lehne ich ab.\n\nBegründung: Die mit Schreiben vom 25. November 2026 angeforderte Geburtsurkunde Ihres Kindes haben Sie bis heute nicht vorgelegt. Die Anspruchsvoraussetzungen konnten daher nicht festgestellt werden.\n\nRechtsbehelfsbelehrung: Gegen diesen Bescheid ist der Einspruch statthaft. Der Einspruch ist innerhalb eines Monats nach Bekanntgabe dieses Bescheides bei der oben bezeichneten Familienkasse schriftlich einzulegen. Bei Zusendung durch einfachen Brief gilt die Bekanntgabe mit dem vierten Tag nach Aufgabe zur Post als bewirkt.\n\nReichen Sie die fehlende Urkunde zusammen mit dem Einspruch ein, wird Ihr Antrag erneut geprüft.\n\nMit freundlichen Grüßen\nIm Auftrag\nT. Muster\n\nMusterbrief: Absender, Personen und Aktenzeichen sind frei erfunden.",
+  "sender": "Familienkasse Musterland",
+  "request": {
+    "text": "Der Antrag auf Kindergeld wird abgelehnt, weil Sie die Geburtsurkunde Ihres Kindes nicht eingereicht haben.",
+    "evidence": [
+      {
+        "start": 204,
+        "end": 267
+      },
+      {
+        "start": 269,
+        "end": 398
+      },
+      {
+        "start": 399,
+        "end": 468
+      }
+    ]
+  },
+  "steps": [
+    {
+      "text": "Falls Sie nicht einverstanden sind: Schreiben Sie einen Einspruch und schicken Sie ihn schriftlich zur Familienkasse Musterland. Legen Sie auch die Geburtsurkunde Ihres Kindes bei.",
+      "evidence": [
+        {
+          "start": 470,
+          "end": 544
+        },
+        {
+          "start": 545,
+          "end": 684
+        },
+        {
+          "start": 798,
+          "end": 894
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "label": "Einspruch einreichen",
+      "date": null,
+      "time": null,
+      "note": "Ein Monat nach dem Tag, an dem Sie diesen Brief bekommen. Wenn der Brief per Post kommt, rechnet man vom vierten Tag nach dem Absenden an der Post.",
+      "evidence": [
+        {
+          "start": 470,
+          "end": 544
+        },
+        {
+          "start": 545,
+          "end": 684
+        },
+        {
+          "start": 685,
+          "end": 796
+        }
+      ]
+    }
+  ]
+}

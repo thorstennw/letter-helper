@@ -1,0 +1,59 @@
+{
+  "transcript": "Stadtwerke Musterstadt GmbH\nKundennummer: 000 123 456\nMusterstadt, 7. Januar 2027\n\nFrau\nAmira Beispiel\nMusterweg 12\n00000 Musterstadt\n\nJahresabrechnung Strom 2026 – Nachforderung\n\nSehr geehrte Frau Beispiel,\n\nfür den Abrechnungszeitraum vom 1. Januar 2026 bis 31. Dezember 2026 haben wir einen Verbrauch von 2.840 kWh ermittelt. Unter Berücksichtigung der von Ihnen geleisteten Abschläge ergibt sich eine Nachforderung in Höhe von 187,43 Euro.\n\nWir bitten Sie, den Betrag bis zum 28. Januar 2027 unter Angabe Ihrer Kundennummer auf das Ihnen bekannte Konto zu überweisen.\n\nAufgrund des gestiegenen Verbrauchs passen wir Ihren monatlichen Abschlag ab dem 1. Februar 2027 von 78,00 Euro auf 94,00 Euro an.\n\nSollte Ihnen die Zahlung in einer Summe nicht möglich sein, setzen Sie sich bitte vor Ablauf der Frist mit uns in Verbindung. Wir vereinbaren gerne eine Ratenzahlung.\n\nMit freundlichen Grüßen\n\nIhr Kundenservice\n\nMusterbrief: Absender, Personen und Aktenzeichen sind frei erfunden.",
+  "sender": "Stadtwerke Musterstadt GmbH",
+  "request": {
+    "text": "Sie müssen 187,43 Euro zahlen (Nachforderung Stromabrechnung 2026). Ab 1. Februar 2027 wird Ihr monatlicher Abschlag von 78,00 Euro auf 94,00 Euro erhöht.",
+    "evidence": [
+      {
+        "start": 329,
+        "end": 443
+      },
+      {
+        "start": 573,
+        "end": 703
+      }
+    ]
+  },
+  "steps": [
+    {
+      "text": "Überweisen Sie 187,43 Euro auf das Konto, das Sie schon kennen. Geben Sie dabei Ihre Kundennummer 000 123 456 an.",
+      "evidence": [
+        {
+          "start": 28,
+          "end": 53
+        },
+        {
+          "start": 445,
+          "end": 571
+        }
+      ]
+    },
+    {
+      "text": "Wenn Sie den Betrag nicht auf einmal zahlen können: Melden Sie sich vor dem 28. Januar 2027 bei Stadtwerke Musterstadt GmbH, um eine Ratenzahlung zu vereinbaren.",
+      "evidence": [
+        {
+          "start": 705,
+          "end": 830
+        },
+        {
+          "start": 831,
+          "end": 871
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "label": "Zahlung der Nachforderung fällig",
+      "date": "2027-01-28",
+      "time": null,
+      "note": null,
+      "evidence": [
+        {
+          "start": 445,
+          "end": 571
+        }
+      ]
+    }
+  ]
+}
