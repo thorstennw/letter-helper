@@ -5,6 +5,10 @@ type Strings = {
   title: string;
   intro: string;
   takePhoto: string;
+  choosePhoto: string;
+  cameraHint: string;
+  capture: string;
+  cancel: string;
   privacy: string;
   trySample: string;
   samples: Record<"appointment" | "bill" | "decision", string>;
@@ -24,7 +28,7 @@ type Strings = {
   disclaimer: string;
   startOver: string;
   sampleNote: string;
-  errors: Record<ReadError | "unreadable_file", string>;
+  errors: Record<ReadError | "unreadable_file" | "photo_lost" | "no_camera", string>;
 };
 
 export const STRINGS: Record<Language, Strings> = {
@@ -32,7 +36,11 @@ export const STRINGS: Record<Language, Strings> = {
     title: "What does this letter want from me?",
     intro:
       "Take a photo of an official letter. You get three answers in plain English, and you can see exactly where the letter says so.",
-    takePhoto: "Take or choose a photo",
+    takePhoto: "Take a photo",
+    choosePhoto: "Choose a photo",
+    cameraHint: "Fit the whole page in the picture and hold still.",
+    capture: "Take photo and read it",
+    cancel: "Cancel",
     privacy:
       "Your photo is sent to an AI service in the EU to be read. We don't save the photo, the letter or the answers. Photograph one page, and cover anything you don't want to send.",
     trySample: "Or try a made-up letter",
@@ -62,6 +70,8 @@ export const STRINGS: Record<Language, Strings> = {
     errors: {
       bad_image: "That picture can't be read. Choose a JPG, PNG or WebP photo.",
       unreadable_file: "Your browser can't open this file. Choose a JPG, PNG or WebP photo.",
+      photo_lost: "Your phone reloaded this page while the camera was open, so the photo was lost. Use \"Take a photo\" here instead, or choose a photo you have already taken.",
+      no_camera: "This page can't use your camera. Allow the camera in your browser, or take the photo with your camera app and choose it here.",
       not_a_letter: "We couldn't find a readable letter in this photo. Try again in good light, with the whole page in the picture.",
       visitor_limit: "You've read 5 letters today, which is the daily limit. You can read more tomorrow. The made-up letters still work.",
       total_limit: "Today's letters are used up for everyone. Come back tomorrow. The made-up letters still work.",
@@ -72,7 +82,11 @@ export const STRINGS: Record<Language, Strings> = {
     title: "Was will dieser Brief von mir?",
     intro:
       "Fotografieren Sie einen Brief vom Amt. Sie bekommen drei Antworten in einfachem Deutsch und sehen genau, wo das im Brief steht.",
-    takePhoto: "Foto machen oder auswählen",
+    takePhoto: "Foto machen",
+    choosePhoto: "Foto auswählen",
+    cameraHint: "Die ganze Seite muss im Bild sein. Halten Sie das Handy ruhig.",
+    capture: "Aufnehmen und lesen",
+    cancel: "Abbrechen",
     privacy:
       "Ihr Foto geht zum Lesen an einen KI-Dienst in der EU. Wir speichern weder das Foto noch den Brief oder die Antworten. Fotografieren Sie eine Seite, und decken Sie ab, was Sie nicht senden möchten.",
     trySample: "Oder einen erfundenen Brief ausprobieren",
@@ -102,6 +116,8 @@ export const STRINGS: Record<Language, Strings> = {
     errors: {
       bad_image: "Dieses Bild lässt sich nicht lesen. Wählen Sie ein Foto als JPG, PNG oder WebP.",
       unreadable_file: "Ihr Browser kann diese Datei nicht öffnen. Wählen Sie ein Foto als JPG, PNG oder WebP.",
+      photo_lost: "Ihr Handy hat diese Seite neu geladen, während die Kamera offen war. Dabei ging das Foto verloren. Nutzen Sie stattdessen hier „Foto machen“, oder wählen Sie ein fertiges Foto aus.",
+      no_camera: "Diese Seite kann Ihre Kamera nicht nutzen. Erlauben Sie die Kamera im Browser, oder machen Sie das Foto mit Ihrer Kamera-App und wählen Sie es hier aus.",
       not_a_letter: "Auf dem Foto ist kein lesbarer Brief. Versuchen Sie es noch einmal bei gutem Licht und mit der ganzen Seite im Bild.",
       visitor_limit: "Sie haben heute 5 Briefe gelesen. Mehr geht an einem Tag nicht. Morgen können Sie weitere lesen. Die erfundenen Briefe funktionieren weiter.",
       total_limit: "Für heute sind alle Briefe aufgebraucht. Kommen Sie morgen wieder. Die erfundenen Briefe funktionieren weiter.",

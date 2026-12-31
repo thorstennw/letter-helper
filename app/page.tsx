@@ -1,9 +1,11 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { Camera } from "@/components/Camera";
 import { LanguageSwitch } from "@/components/LanguageSwitch";
 import { Result } from "@/components/Result";
 import { StartScreen } from "@/components/StartScreen";
+import { browserStore, takeInterruptedPhoto } from "@/lib/interruptedPhoto";
 import { preparePhoto } from "@/lib/photo";
 import type { ReadError, ReadResponse } from "@/lib/readResponse";
 import { sampleImage, SAMPLES, type SampleId } from "@/lib/samples";
@@ -12,7 +14,8 @@ import { useLanguage } from "@/lib/useLanguage";
 import type { CheckedReading } from "@/lib/verify";
 
 type View =
-  | { name: "start"; error?: ReadError | "unreadable_file" }
+  | { name: "start"; error?: ReadError | "unreadable_file" | "photo_lost" | "no_camera" }
+  | { name: "camera" }
   | { name: "reading"; image: string }
   | { name: "photo"; image: string; reading: CheckedReading }
   | { name: "sample"; id: SampleId };
@@ -23,6 +26,11 @@ export default function HomePage() {
   const top = useRef<HTMLElement>(null);
   const strings = STRINGS[language];
 
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the server can't know this, so it has to wait for the browser
+    if (takeInterruptedPhoto(browserStore())) setView({ name: "start", error: "photo_lost" });
+  }, []);
+
   // Each view replaces the last, so screen readers and the scroll position start over with it.
   useEffect(() => {
     if (view.name === "start" && !view.error) return;
@@ -30,10 +38,10 @@ export default function HomePage() {
     window.scrollTo({ top: 0 });
   }, [view]);
 
-  async function read(file: File) {
+  async function read(source: File | HTMLVideoElement) {
     let photo: Blob;
     try {
-      photo = await preparePhoto(file);
+      photo = await preparePhoto(source);
     } catch {
       setView({ name: "start", error: "unreadable_file" });
       return;
@@ -80,8 +88,17 @@ export default function HomePage() {
           <StartScreen
             strings={strings}
             error={view.error && strings.errors[view.error]}
+            onCamera={() => setView({ name: "camera" })}
             onPhoto={read}
             onSample={(id) => setView({ name: "sample", id })}
+          />
+        )}
+        {view.name === "camera" && (
+          <Camera
+            strings={strings}
+            onPhoto={read}
+            onUnavailable={() => setView({ name: "start", error: "no_camera" })}
+            onCancel={startOver}
           />
         )}
         {view.name === "reading" && (
