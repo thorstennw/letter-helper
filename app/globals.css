@@ -97,6 +97,11 @@ button {
   cursor: pointer;
 }
 
+.primary:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
 .text-button {
   min-height: 2.75rem;
   padding: 0;
@@ -135,6 +140,13 @@ button {
 .start .alert {
   max-width: 34rem;
   margin-bottom: 1.25rem;
+}
+
+.photo-actions,
+.camera-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
 }
 
 /* The input fills the button invisibly, so it keeps its keyboard and screen reader support. */
@@ -207,6 +219,25 @@ button {
     grid-template-columns: 3fr 2fr;
     align-items: end;
   }
+}
+
+/* Camera */
+
+.camera {
+  padding: 0 var(--gutter) 1.5rem;
+}
+
+.camera p {
+  font-weight: 700;
+}
+
+/* Leaves room for the buttons, so nobody has to scroll with a letter in one hand. */
+.camera video {
+  display: block;
+  max-width: 100%;
+  max-height: 62dvh;
+  margin: 0.75rem 0;
+  background: var(--ink);
 }
 
 /* Reading */
