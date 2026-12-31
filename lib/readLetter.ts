@@ -19,7 +19,7 @@ const TRANSCRIBE = `Copy the text of the letter in this picture word for word, i
 
 const LANGUAGE_RULES: Record<Language, string> = {
   en: `Write in plain English and address the person as "you". Write dates like 3 May 2027 and amounts like €12.50.`,
-  de: `Write in plain, everyday German (einfache Sprache), without English words, and address the person as "Sie". Replace official words: "zahlen" instead of "entrichten", "Termin" instead of "Vorsprache", "mitbringen" instead of "vorlegen". Never write "uns" or "wir" for the sender: "Schreiben Sie der Stadt Musterstadt", not "Schreiben Sie uns".`,
+  de: `Write in plain, everyday German (einfache Sprache), without English words, and address the person as "Sie". Replace official words: "zahlen" instead of "entrichten", "Termin" instead of "Vorsprache", "mitbringen" instead of "vorlegen", "schicken" instead of "einreichen". Never write "uns" or "wir" for the sender: "Schicken Sie der Stadt Musterstadt den Vertrag", not "Schicken Sie uns den Vertrag". Use "schreiben" only when the person has to write something themselves.`,
 };
 
 function explainInstructions(language: Language): string {
